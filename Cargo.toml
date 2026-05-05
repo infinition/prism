@@ -1,0 +1,25 @@
+[package]
+name = "prism"
+version = "1.0.0"
+edition = "2021"
+description = "High-performance file selector and bundler for AI-assisted development"
+
+[dependencies]
+eframe = { version = "0.31", features = ["persistence"] }
+egui = "0.31"
+egui_extras = "0.31"
+rfd = "0.15"
+arboard = "3"
+notify = "7"
+rayon = "1.10"
+walkdir = "2"
+regex = "1"
+open = "5"
+serde = { version = "1", features = ["derive"] }
+chrono = "0.4"
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+strip = true
