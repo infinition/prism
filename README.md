@@ -1,22 +1,42 @@
 # Prism
+
 > High-performance codebase analyzer and AI context bundler.
 
-<img width="824" height="455" alt="image" src="https://github.com/user-attachments/assets/07bb31fd-cb80-49c2-a8fe-690cd28c3e8e" />
-
+<img width="824" height="455" alt="Prism interface screenshot" src="https://github.com/user-attachments/assets/07bb31fd-cb80-49c2-a8fe-690cd28c3e8e" />
 
 ## Features
-- **Context Bundler**: Package codebases for LLM prompts with ASCII trees.
-- **Visualizer**: Interactive Treemaps and Bar Charts (SpaceSniffer style).
-- **Real-time**: OSINT-style file system watcher.
-- **Pure Rust**: Blazing fast, zero-copy analysis.
+
+- **Context Bundler**: Packages codebase directories into a consolidated text file for LLM prompts, including ASCII file trees.
+- **Visualizer**: Generates interactive treemaps and bar charts inspired by SpaceSniffer to inspect codebase composition.
+- **Real-time Watcher**: Monitors file system events to update statistics dynamically.
+- **Performance**: Written in Rust using zero-copy analysis for high throughput.
 
 ## Build & Run
-- **Build**: `cargo build --release`
-- **Run**: `./target/release/prism.exe`
+
+Build the release binary:
+```bash
+cargo build --release
+```
+
+Run the application:
+```bash
+./target/release/prism.exe
+```
 
 ## CI/CD
-- Push a `v*` tag to trigger an automated Windows release.
+
+Pushing a `v*` release tag triggers an automated build and release pipeline for Windows targets.
+
+## Star History
+
+<a href="https://www.star-history.com/?repos=infinition%2Fprism&type=date&legend=top-left">
+ <picture>
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=infinition/prism&type=date&theme=dark&legend=top-left" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=infinition/prism&type=date&legend=top-left" />
+   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=infinition/prism&type=date&legend=top-left" />
+ </picture>
+</a>
 
 ## License
-MIT License. See [LICENSE](LICENSE) for details.
 
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
